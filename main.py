@@ -4,7 +4,7 @@ import os
 
 ENTRY_TEXT = (
     "I'm late: my cat sat on my shoes and won't move. "
-    "I offered treats; she put a paw on my car keys."
+    "I shook the treat bag. Without breaking eye contact, she put one paw on my car keys."
 )
 
 
